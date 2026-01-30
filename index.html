@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grupo Vip - Naturaleza Pratas</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #1f2933, #0f172a);
+      color: #ffffff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 420px;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      padding: 24px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    h1 {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+      color: #e5e7eb;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #22c55e;
+      color: #064e3b;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      margin-bottom: 16px;
+      font-weight: bold;
+    }
+
+    .live-info {
+      font-size: 1.1rem;
+      margin-bottom: 16px;
+      line-height: 1.5;
+    }
+
+    .live-info strong {
+      color: #38bdf8;
+    }
+
+    .benefits {
+      background: rgba(0,0,0,0.3);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 20px;
+      text-align: left;
+      font-size: 0.95rem;
+    }
+
+    .benefits ul {
+      list-style: none;
+    }
+
+    .benefits li {
+      margin-bottom: 10px;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .benefits li::before {
+      content: "✔";
+      color: #22c55e;
+      font-weight: bold;
+    }
+
+    .cta-btn {
+      display: block;
+      width: 100%;
+      background: #22c55e;
+      color: #064e3b;
+      text-decoration: none;
+      padding: 14px;
+      border-radius: 12px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(34,197,94,0.4);
+    }
+
+    .footer {
+      margin-top: 16px;
+      font-size: 0.8rem;
+      color: #cbd5f5;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <span class="badge">Grupo VIP Exclusivo</span>
+
+    <h1>Grupo Vip<br>Naturaleza Pratas</h1>
+
+    <p class="live-info">
+      🔴 <strong>Live ao vivo neste domingo</strong><br />
+      ⏰ A partir das <strong>15h da tarde</strong>
+    </p>
+
+    <div class="benefits">
+      <ul>
+        <li>Benefícios exclusivos para membros VIP</li>
+        <li>Conteúdos especiais durante a live</li>
+        <li>Vantagens que não serão divulgadas fora do grupo</li>
+      </ul>
+    </div>
+
+    <a
+      href="https://chat.whatsapp.com/Cyw4jNwTIRfKs5b2eKEFzM?mode=gi_t"
+      class="cta-btn"
+      target="_blank"
+      onclick="trackClick()"
+    >
+      👉 Entrar no Grupo VIP
+    </a>
+
+    <div class="footer">
+      Vagas limitadas • Acesso gratuito
+    </div>
+  </div>
+
+  <script>
+    function trackClick() {
+      console.log("Clique no botão do Grupo VIP");
+    }
+  </script>
+
+</body>
+</html>
